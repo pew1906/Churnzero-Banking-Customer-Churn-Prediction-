@@ -1,0 +1,353 @@
+{
+  "model_results": {
+    "XGBoost": {
+      "roc_auc": 1.0,
+      "f1": 0.9942,
+      "precision": 1.0,
+      "recall": 0.9885,
+      "pr_auc": 0.9999,
+      "cm": [
+        [
+          1360,
+          0
+        ],
+        [
+          3,
+          258
+        ]
+      ]
+    },
+    "LightGBM": {
+      "roc_auc": 0.9999,
+      "f1": 0.9923,
+      "precision": 0.9961,
+      "recall": 0.9885,
+      "pr_auc": 0.9994,
+      "cm": [
+        [
+          1359,
+          1
+        ],
+        [
+          3,
+          258
+        ]
+      ]
+    },
+    "RandomForest": {
+      "roc_auc": 0.9994,
+      "f1": 0.9844,
+      "precision": 1.0,
+      "recall": 0.9693,
+      "pr_auc": 0.9978,
+      "cm": [
+        [
+          1360,
+          0
+        ],
+        [
+          8,
+          253
+        ]
+      ]
+    },
+    "LogisticRegression": {
+      "roc_auc": 0.9999,
+      "f1": 0.9942,
+      "precision": 1.0,
+      "recall": 0.9885,
+      "pr_auc": 0.9997,
+      "cm": [
+        [
+          1360,
+          0
+        ],
+        [
+          3,
+          258
+        ]
+      ]
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "total_digital_logins",
+      "importance": 0.1702987253665924
+    },
+    {
+      "feature": "relationship_manager_interaction_count",
+      "importance": 0.1167234554886818
+    },
+    {
+      "feature": "balance_decline_percentage",
+      "importance": 0.07058961689472198
+    },
+    {
+      "feature": "campaign_response_count",
+      "importance": 0.06140436232089996
+    },
+    {
+      "feature": "unresolved_complaint_count",
+      "importance": 0.05544373393058777
+    },
+    {
+      "feature": "total_trans_count",
+      "importance": 0.05165155604481697
+    },
+    {
+      "feature": "monthly_transaction_value",
+      "importance": 0.047584082931280136
+    },
+    {
+      "feature": "customer_feedback_sentiment",
+      "importance": 0.030202073976397514
+    },
+    {
+      "feature": "cash_withdrawal_count",
+      "importance": 0.028925659134984016
+    },
+    {
+      "feature": "avg_monthly_balance",
+      "importance": 0.023419715464115143
+    },
+    {
+      "feature": "avg_quarterly_balance",
+      "importance": 0.02276572398841381
+    },
+    {
+      "feature": "escalation_count",
+      "importance": 0.01927986554801464
+    },
+    {
+      "feature": "emi_payment_delay_count",
+      "importance": 0.018281185999512672
+    },
+    {
+      "feature": "credit_utilization_3m_avg",
+      "importance": 0.017871294170618057
+    },
+    {
+      "feature": "minimum_due_paid_flag",
+      "importance": 0.017642134800553322
+    },
+    {
+      "feature": "credit_card_spend",
+      "importance": 0.015816304832696915
+    },
+    {
+      "feature": "total_revolving_bal",
+      "importance": 0.013141999952495098
+    },
+    {
+      "feature": "competitor_bank_offer_awareness",
+      "importance": 0.012401270680129528
+    },
+    {
+      "feature": "referral_count",
+      "importance": 0.011632460169494152
+    },
+    {
+      "feature": "current_balance",
+      "importance": 0.011510494165122509
+    }
+  ],
+  "shap_importance": [
+    {
+      "feature": "balance_decline_percentage",
+      "shap_importance": 1.1333608627319336
+    },
+    {
+      "feature": "total_digital_logins",
+      "shap_importance": 1.0526542663574219
+    },
+    {
+      "feature": "total_trans_count",
+      "shap_importance": 0.9560524821281433
+    },
+    {
+      "feature": "cash_withdrawal_count",
+      "shap_importance": 0.7787129878997803
+    },
+    {
+      "feature": "relationship_manager_interaction_count",
+      "shap_importance": 0.7235434055328369
+    },
+    {
+      "feature": "customer_feedback_sentiment",
+      "shap_importance": 0.6510312557220459
+    },
+    {
+      "feature": "total_revolving_bal",
+      "shap_importance": 0.5703809857368469
+    },
+    {
+      "feature": "customer_lifetime_value",
+      "shap_importance": 0.5380443930625916
+    },
+    {
+      "feature": "retention_offer_received",
+      "shap_importance": 0.505145251750946
+    },
+    {
+      "feature": "referral_count",
+      "shap_importance": 0.49263995885849
+    },
+    {
+      "feature": "email_open_rate",
+      "shap_importance": 0.4900307357311249
+    },
+    {
+      "feature": "minimum_due_paid_flag",
+      "shap_importance": 0.4786950945854187
+    },
+    {
+      "feature": "avg_quarterly_balance",
+      "shap_importance": 0.41492408514022827
+    },
+    {
+      "feature": "debit_card_transaction_count",
+      "shap_importance": 0.40274131298065186
+    },
+    {
+      "feature": "service_request_count",
+      "shap_importance": 0.39208969473838806
+    }
+  ],
+  "churn_trend": [
+    {
+      "month": "Jan",
+      "churn_rate": 13.5,
+      "predicted_churners": 592,
+      "retained": 384
+    },
+    {
+      "month": "Feb",
+      "churn_rate": 15.23,
+      "predicted_churners": 535,
+      "retained": 454
+    },
+    {
+      "month": "Mar",
+      "churn_rate": 14.44,
+      "predicted_churners": 646,
+      "retained": 413
+    },
+    {
+      "month": "Apr",
+      "churn_rate": 15.5,
+      "predicted_churners": 597,
+      "retained": 401
+    },
+    {
+      "month": "May",
+      "churn_rate": 16.09,
+      "predicted_churners": 597,
+      "retained": 411
+    },
+    {
+      "month": "Jun",
+      "churn_rate": 14.23,
+      "predicted_churners": 595,
+      "retained": 452
+    },
+    {
+      "month": "Jul",
+      "churn_rate": 15.02,
+      "predicted_churners": 611,
+      "retained": 478
+    },
+    {
+      "month": "Aug",
+      "churn_rate": 16.2,
+      "predicted_churners": 619,
+      "retained": 501
+    },
+    {
+      "month": "Sep",
+      "churn_rate": 14.76,
+      "predicted_churners": 670,
+      "retained": 504
+    },
+    {
+      "month": "Oct",
+      "churn_rate": 18.63,
+      "predicted_churners": 685,
+      "retained": 466
+    },
+    {
+      "month": "Nov",
+      "churn_rate": 15.68,
+      "predicted_churners": 667,
+      "retained": 473
+    },
+    {
+      "month": "Dec",
+      "churn_rate": 19.07,
+      "predicted_churners": 678,
+      "retained": 488
+    }
+  ],
+  "dataset_stats": {
+    "total_customers": 8101,
+    "churned": 1302,
+    "retained": 6799,
+    "churn_rate": 16.07,
+    "avg_age": 46.4,
+    "avg_tenure": 36.0,
+    "avg_clv": 14102.0,
+    "avg_satisfaction": 3.63,
+    "avg_balance": 15212.0,
+    "revenue_at_risk": 9724939.0,
+    "high_risk_count": 1299,
+    "medium_risk_count": 0
+  },
+  "region_distribution": [
+    {
+      "region": "Central",
+      "churned": 205,
+      "total": 1219,
+      "churn_rate": 16.8
+    },
+    {
+      "region": "East",
+      "churned": 246,
+      "total": 1470,
+      "churn_rate": 16.7
+    },
+    {
+      "region": "North",
+      "churned": 287,
+      "total": 1814,
+      "churn_rate": 15.8
+    },
+    {
+      "region": "South",
+      "churned": 319,
+      "total": 1999,
+      "churn_rate": 16.0
+    },
+    {
+      "region": "West",
+      "churned": 245,
+      "total": 1599,
+      "churn_rate": 15.3
+    }
+  ],
+  "segment_distribution": [
+    {
+      "customer_segment": "Affluent",
+      "churned": 554,
+      "total": 3398
+    },
+    {
+      "customer_segment": "HNI",
+      "churned": 275,
+      "total": 1895
+    },
+    {
+      "customer_segment": "Mass",
+      "churned": 473,
+      "total": 2808
+    }
+  ]
+}
